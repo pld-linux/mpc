@@ -40,13 +40,13 @@ This package provides bash-completion for mpc.
 %setup -q
 
 %build
-%meson build \
+%meson \
 	-Ddocumentation=enabled
-%ninja_build -C build
+%meson_build
 
 %install
 rm -rf $RPM_BUILD_ROOT
-%ninja_install -C build
+%meson_install
 
 install -d $RPM_BUILD_ROOT/etc/bash_completion.d
 cp -p contrib/mpc-completion.bash $RPM_BUILD_ROOT/etc/bash_completion.d
