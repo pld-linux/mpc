@@ -1,14 +1,15 @@
 Summary:	Comandline client for mpd
 Summary(pl.UTF-8):	Klient wiersza poleceń dla mpd
 Name:		mpc
-Version:	0.35
+Version:	0.36
 Release:	1
 License:	GPL v2+
 Group:		Applications
 Source0:	https://www.musicpd.org/download/mpc/0/%{name}-%{version}.tar.xz
-# Source0-md5:	f609716926f9d59b189025f8c7a24dd0
+# Source0-md5:	9d7237416ec948fb03792fb9da967a06
 URL:		http://www.musicpd.org
-BuildRequires:	libmpdclient-devel >= 2.18
+BuildRequires:	gcc >= 6:4.6
+BuildRequires:	libmpdclient-devel >= 2.20
 BuildRequires:	meson >= 0.47
 BuildRequires:	ninja
 BuildRequires:	pkgconfig
@@ -17,7 +18,7 @@ BuildRequires:	rpmbuild(macros) >= 2.042
 BuildRequires:	sphinx-pdg
 BuildRequires:	tar >= 1:1.22
 BuildRequires:	xz
-Requires:	libmpdclient >= 2.18
+Requires:	libmpdclient >= 2.20
 Suggests:	bash-completion-%{name}
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
